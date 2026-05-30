@@ -2,6 +2,7 @@
 
 This project analyzes accident-level data from the **FARS (Fatality Analysis Reporting System)** to explore **how alcohol and other factors (weather, time of day, road conditions) contribute to crashes**.  
 It focuses on **data loading, preprocessing, feature engineering, supervised learning, and exploratory analysis** to understand potential correlations and risk factors.
+- Authors Jarvin Chavez, and Emmanuel Taboada
 
 ---
 
